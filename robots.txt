@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.baseline-solutions-inc.com/sitemap.xml
